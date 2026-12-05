@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | GG Arena</title>
+  <link rel="stylesheet" href="home.css">
+  <script src="cursor-effects.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">GG Arena</a>
+    <nav aria-label="Main navigation"><ul class="nav-links"></ul></nav>
+  </header>
+  <main class="arena-page">
+    <section class="page-hero">
+      <p class="eyebrow">REP YOUR TEAM</p>
+      <h1>ARENA <span>SHOP</span></h1>
+      <p class="arena-intro">Browse sample esports-inspired apparel and accessories. Add items to your cart to see the points you would earn.</p>
+    </section>
+    <p class="callout">Prototype shop: products and sample prices are illustrative only. Recording a demo order collects no payment and does not place a real order.</p>
+    <div class="shop-layout">
+      <section id="product-grid" class="product-grid" aria-label="Merchandise products"></section>
+      <aside class="cart-panel" aria-label="Shopping cart">
+        <h2>Your Cart</h2>
+        <ul id="cart-items"><li>Your cart is empty.</li></ul>
+        <div class="cart-summary">
+          <div><span>Sample total</span><strong id="cart-total">$0.00</strong></div>
+          <div><span>Points to earn</span><strong><span id="cart-points">0</span> GAP</strong></div>
+        </div>
+        <button id="demo-checkout" class="action-button" type="button" disabled>Record Demo Order</button>
+        <p class="cart-warning">No payment is processed. Sign up or log in before recording a demo order to earn GAP points. Demo orders are saved only in this browser.</p>
+      </aside>
+    </div>
+  </main>
+  <footer><div class="logo">GG Arena</div><p>Where competition comes together.</p></footer>
+  <script src="arena.js"></script>
+</body>
+</html>

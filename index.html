@@ -8,14 +8,40 @@
 </head>
 <body>
   <header class="site-header">
-    <div class="logo">GG Arena</div>
-    <nav aria-label="Main navigation">
-      <ul class="nav-links">
-        <li><a href="#about">Home</a></li>
-        <li><a href="#Lead-Story">News</a></li>
-        <li><a href="#game-updates">Games</a></li>
-      </ul>
-    </nav>
+    <a class="site-brand" href="index.html" aria-label="GG Arena home">
+      <svg class="site-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2.5 5 13h5.5L9.8 21.5 19 10h-5.3l-.2-7.5Z" fill="currentColor"/></svg>
+      <span><span class="site-brand-gg">GG</span> <span class="site-brand-arena">Arena</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-controls="site-navigation-panel" aria-expanded="false" aria-label="Open navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="header-panel" id="site-navigation-panel">
+      <nav class="main-nav" aria-label="Main">
+        <ul class="nav-links">
+          <li><a class="active" href="index.html#about" aria-current="page">Home</a></li>
+          <li><a href="Latest-shit.html#news">News</a></li>
+          <li><a href="Latest-shit.html#games">Games</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="exchange.html">Exchange</a></li>
+          <li class="nav-more">
+            <button class="nav-more-toggle" type="button" aria-controls="site-more-menu" aria-expanded="false">More
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="nav-dropdown" id="site-more-menu">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="learn.html">Learn More</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="header-balance" href="dashboard.html">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m10 4.7 1.6 3.2 3.5.5-2.5 2.4.6 3.5-3.2-1.7-3.2 1.7.6-3.5-2.5-2.4 3.5-.5L10 4.7Z" fill="currentColor"/></svg>
+          <span>GAP</span><strong data-gap-balance>0</strong>
+        </a>
+        <a class="account-button" href="account.html">Account</a>
+      </div>
+    </div>
   </header>
 
   <main>
@@ -28,77 +54,65 @@
       </section>
 
       <section id="Lead-Story">
-        <p class="section-label">LEAD STORY</p>
-        <div class="lead-carousel">
+        <p class="section-label">LATEST FROM THE SCENE</p>
+        <div class="lead-carousel" aria-label="Featured esports news">
+          <button class="carousel-arrow" type="button" data-direction="-1" aria-label="Previous story">&lt;</button>
           <div class="lead-slides">
-            <article class="news-card lead-slide active" aria-label="Lead story 1">
+            <article class="news-card lead-slide active">
               <div class="news-image">
-                <img src="lead news pic/cs2.lead.jpg" alt="FURIA and HK RIVALS CS2 champions">
-                <span class="tag">CS2 FINAL</span>
+                <img src="lead news pic/valo.lead.jpg" alt="Valorant esports lead story">
+                <span class="tag">VALORANT</span>
               </div>
               <div class="news-content">
-                <p class="article-meta">COUNTER-STRIKE 2 | RESULTS | 5 Min read</p>
+                <p class="article-meta">ESPORTS · LATEST</p>
                 <details class="article-expand">
-                  <summary>
-                    <h2>FURIA defeats HK RIVALS</h2>
-                    <p>FURIA lifts the championship trophy after securing the final against HK RIVALS.</p>
-                  </summary>
+                  <summary><h2>Valorant teams enter a new season</h2></summary>
                   <div class="full-article">
-                    <p>The championship match gave both teams a chance to prove themselves on the biggest stage.</p>
-                    <p>FURIA completes the win and celebrates the major title with an emphatic result over HK RIVALS.</p>
+                    <p>Follow the latest roster moves, regional events and match results from the professional Valorant scene.</p>
                   </div>
                 </details>
               </div>
             </article>
 
-            <article class="news-card lead-slide" aria-label="Lead story 2">
+            <article class="news-card lead-slide">
               <div class="news-image">
-                <img src="lead news pic/valo.lead.jpg" alt="Valorant Mobile coming to China">
-                <span class="tag">BREAKING NEWS</span>
+                <img src="lead news pic/mw4.lead.jpg" alt="Modern Warfare 4 lead story">
+                <span class="tag">MODERN WARFARE 4</span>
               </div>
               <div class="news-content">
-                <p class="article-meta">VALORANT MOBILE | CHINA | 4 Min read</p>
+                <p class="article-meta">MULTIPLAYER · UPDATES</p>
                 <details class="article-expand">
-                  <summary>
-                    <h2>Valorant Mobile comes to China</h2>
-                    <p>Riot's mobile version of Valorant is officially announced for the Chinese gaming market.</p>
-                  </summary>
+                  <summary><h2>Modern Warfare 4 competitive update</h2></summary>
                   <div class="full-article">
-                    <p>The announcement introduces Valorant to mobile players across China, with more details expected after launch.</p>
-                    <p>Fans can expect the recognizable tactical gameplay adapted for a mobile control system.</p>
+                    <p>Catch up on the newest competitive changes, seasonal releases and community announcements.</p>
                   </div>
                 </details>
               </div>
             </article>
 
-            <article class="news-card lead-slide" aria-label="Lead story 3">
+            <article class="news-card lead-slide">
               <div class="news-image">
-                <img src="lead news pic/mw4.lead.jpg" alt="Modern Warfare 4 launch trailer news">
-                <span class="tag">NEWS</span>
+                <img src="lead news pic/cs2.lead.jpg" alt="Counter-Strike 2 lead story">
+                <span class="tag">COUNTER-STRIKE 2</span>
               </div>
               <div class="news-content">
-                <p class="article-meta">MODERN WARFARE 4 | LAUNCH | 6 Min read</p>
+                <p class="article-meta">CS2 · TOURNAMENTS</p>
                 <details class="article-expand">
-                  <summary>
-                    <h2>MW4 launches with a new trailer</h2>
-                    <p>The October 23 launch trailer reveals a Korea invasion storyline and returning characters.</p>
-                  </summary>
+                  <summary><h2>The road to the next major</h2></summary>
                   <div class="full-article">
-                    <p>The new preview highlights a global conflict and confirms the return of familiar Modern Warfare characters.</p>
-                    <p>Campaign footage, in-game action and the October 23 release date headline the latest announcement.</p>
+                    <p>Explore tournament standings, map news and team performances across the Counter-Strike 2 circuit.</p>
                   </div>
                 </details>
               </div>
             </article>
           </div>
+          <button class="carousel-arrow" type="button" data-direction="1" aria-label="Next story">&gt;</button>
           <div class="carousel-controls">
-            <button class="carousel-arrow" type="button" data-direction="-1" aria-label="Previous lead story">&lt;</button>
-            <div class="carousel-dots" aria-label="Choose lead story">
-              <button class="carousel-dot active" type="button" aria-label="Lead story 1"></button>
-              <button class="carousel-dot" type="button" aria-label="Lead story 2"></button>
-              <button class="carousel-dot" type="button" aria-label="Lead story 3"></button>
+            <div class="carousel-dots" aria-label="Choose featured story">
+              <button class="carousel-dot active" type="button" data-slide="0" aria-label="Story 1"></button>
+              <button class="carousel-dot" type="button" data-slide="1" aria-label="Story 2"></button>
+              <button class="carousel-dot" type="button" data-slide="2" aria-label="Story 3"></button>
             </div>
-            <button class="carousel-arrow" type="button" data-direction="1" aria-label="Next lead story">&gt;</button>
           </div>
         </div>
       </section>
@@ -145,50 +159,65 @@
         </a>
       </div>
     </section>
+    <section class="game-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">EARN · SHOP · EXCHANGE</p>
+          <h2>GG Arena Points</h2>
+        </div>
+        <a href="dashboard.html">Open dashboard</a>
+      </div>
+      <p class="hero-description">Read eligible esports stories to earn GAP, browse team-inspired merchandise, and explore sample in-game rewards.</p>
+      <div class="section-heading">
+        <a href="shop.html">Explore the Shop</a>
+        <a href="exchange.html">Visit Exchange</a>
+      </div>
+    </section>
   </main>
   <footer>
     <div class="logo">GG Arena</div>
     <p>Where competition comes together.</p>
   </footer>
-  <script>
-    const leadSlides = [...document.querySelectorAll(".lead-slide")];
-    const carouselDots = [...document.querySelectorAll(".carousel-dot")];
-    let activeLead = 0;
-
-    function showLead(index, direction = 1) {
-      const oldLead = activeLead;
-      activeLead = (index + leadSlides.length) % leadSlides.length;
-      leadSlides.forEach((slide, slideIndex) => {
-        slide.classList.toggle("active", slideIndex === activeLead);
-        slide.classList.remove("shuffle-next", "shuffle-prev");
-        const articleDetails = slide.querySelector("details");
-        if (slideIndex !== activeLead) {
-          articleDetails.open = false;
-        }
-      });
-      if (activeLead !== oldLead) {
-        const activeSlide = leadSlides[activeLead];
-        requestAnimationFrame(() => {
-          activeSlide.classList.add(direction > 0 ? "shuffle-next" : "shuffle-prev");
-        });
-      }
-      carouselDots.forEach((dot, dotIndex) => {
-        dot.classList.toggle("active", dotIndex === activeLead);
-      });
-    }
-
-    document.querySelectorAll(".carousel-arrow").forEach((arrow) => {
-      arrow.addEventListener("click", () => {
-        const direction = Number(arrow.dataset.direction);
-        showLead(activeLead + direction, direction);
-      });
-    });
-
-    carouselDots.forEach((dot, dotIndex) => {
-      dot.addEventListener("click", () => showLead(dotIndex, dotIndex > activeLead ? 1 : -1));
-    });
-
-  </script>
   <script src="cursor-effects.js"></script>
+  <script>
+    (() => {
+      const carousel = document.querySelector(".lead-carousel");
+      if (!carousel) return;
+
+      const slides = [...carousel.querySelectorAll(".lead-slide")];
+      const dots = [...carousel.querySelectorAll(".carousel-dot")];
+      let activeIndex = 0;
+
+      function showSlide(nextIndex, direction) {
+        if (!slides.length) return;
+        nextIndex = (nextIndex + slides.length) % slides.length;
+        if (nextIndex === activeIndex) return;
+
+        slides.forEach((slide, index) => {
+          slide.classList.remove("active", "shuffle-next", "shuffle-prev");
+          if (index === nextIndex) {
+            slide.classList.add("active", direction > 0 ? "shuffle-next" : "shuffle-prev");
+          }
+        });
+        dots.forEach((dot, index) => dot.classList.toggle("active", index === nextIndex));
+        activeIndex = nextIndex;
+      }
+
+      carousel.querySelectorAll(".carousel-arrow").forEach((button) => {
+        button.addEventListener("click", () => {
+          const direction = Number(button.dataset.direction);
+          showSlide(activeIndex + direction, direction);
+        });
+      });
+
+      dots.forEach((dot) => {
+        dot.addEventListener("click", () => {
+          const nextIndex = Number(dot.dataset.slide);
+          showSlide(nextIndex, nextIndex > activeIndex ? 1 : -1);
+        });
+      });
+    })();
+  </script>
+  <script src="arena.js"></script>
 </body>
 </html>

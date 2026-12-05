@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exchange | GG Arena</title>
+  <link rel="stylesheet" href="home.css">
+  <script src="cursor-effects.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">GG Arena</a>
+    <nav aria-label="Main navigation"><ul class="nav-links"></ul></nav>
+  </header>
+  <main class="arena-page">
+    <section class="page-hero">
+      <p class="eyebrow">TURN YOUR POINTS INTO REWARDS</p>
+      <h1>GAP <span>EXCHANGE</span></h1>
+      <p class="arena-intro">Choose a game reward and exchange GG Arena Points. Your balance and exchange history are saved in this browser.</p>
+    </section>
+    <section class="arena-section">
+      <div class="stats-grid">
+        <article class="stat-card"><span>AVAILABLE BALANCE</span><strong><span data-gap-balance>0</span> GAP</strong></article>
+        <article class="stat-card"><span>HOW TO EARN</span><strong>Read + Shop</strong></article>
+        <article class="stat-card"><span>RATE</span><strong>100 GAP*</strong></article>
+      </div>
+      <p class="callout">*Sample prototype rates only. Exchanges and your IGN are saved in this browser for demonstration only; your IGN is not sent to a game provider. This prototype does not deliver codes, currency, or account credit. A future live program would require eligibility and availability checks.</p>
+    </section>
+    <section class="arena-section">
+      <h2>Available game rewards</h2>
+      <p>Each exchange costs the listed number of points. Confirm each exchange before it is recorded.</p>
+      <div id="exchange-options" class="exchange-grid"></div>
+    </section>
+    <section class="arena-section">
+      <h2>Exchange history</h2>
+      <div class="table-wrap"><table class="history-table"><thead><tr><th>Date</th><th>Reward</th><th>IGN / Username</th><th>Points</th></tr></thead><tbody data-exchange-rows><tr><td colspan="4">No transactions yet.</td></tr></tbody></table></div>
+    </section>
+  </main>
+  <footer><div class="logo">GG Arena</div><p>Where competition comes together.</p></footer>
+  <script src="arena.js"></script>
+</body>
+</html>

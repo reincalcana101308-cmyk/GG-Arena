@@ -1,0 +1,7 @@
+node_modules/
+npm-debug.log*
+cloudflared.exe
+new.exe
+new.cpp
+.vscode/
+desktop.ini

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo Account | GG Arena</title>
+  <link rel="stylesheet" href="home.css">
+  <script src="cursor-effects.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">GG Arena</a>
+    <nav aria-label="Main navigation"><ul class="nav-links"></ul></nav>
+  </header>
+  <main class="arena-page">
+    <section class="page-hero">
+      <p class="eyebrow">OPTIONAL · DEMO ONLY</p>
+      <h1>YOUR <span>ACCOUNT</span></h1>
+      <p class="arena-intro">Sign up or log in to earn demo points. This does not create a real account or sync saved rewards.</p>
+    </section>
+    <section class="callout account-demo-notice" aria-label="Demo security notice">
+      Demo only: your email and salted password hash are held in this browser tab's session storage; your password itself is never saved or sent to a server. Closing the tab clears the demo account. Do not use a real password. This is not production authentication.
+    </section>
+    <section class="account-session" id="account-session" aria-label="Signed-in demo account" hidden>
+      <p id="account-session-message" role="status" aria-live="polite"></p>
+      <button class="text-button" id="logout-button" type="button">Sign out</button>
+    </section>
+    <section class="account-forms" aria-label="Demo account forms">
+      <article class="account-card">
+        <h2>Sign up</h2>
+        <p>Create a temporary demo account for this browser tab.</p>
+        <form class="account-form" id="signup-form">
+          <label for="signup-email">Email</label>
+          <input id="signup-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+          <label for="signup-password">Password</label>
+          <input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="12" maxlength="128" required>
+          <small>Use at least 12 characters for this demo.</small>
+          <button class="action-button" type="submit">Create demo account</button>
+          <p class="account-status" id="signup-status" role="status" aria-live="polite"></p>
+        </form>
+      </article>
+      <article class="account-card">
+        <h2>Log in</h2>
+        <p>Log in to a demo account created in this browser tab.</p>
+        <form class="account-form" id="login-form">
+          <label for="login-email">Email</label>
+          <input id="login-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+          <label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password" autocomplete="current-password" maxlength="128" required>
+          <button class="action-button" type="submit">Log in</button>
+          <p class="account-status" id="login-status" role="status" aria-live="polite"></p>
+        </form>
+      </article>
+    </section>
+  </main>
+  <footer><div class="logo">GG Arena</div><p>Where competition comes together.</p></footer>
+  <script src="arena.js"></script>
+  <script src="account-demo.js"></script>
+</body>
+</html>
